@@ -1,18 +1,22 @@
 # 双商トレーニング手冊
 
-> **共同参加。** このプロジェクトは ChatGPT、Grok Build、Devin、Antigravity が共同で参加して作られています。メンテナーが目標を定め、結果を確認し、採用を決めています。OpenAI、xAI、Cognition、Google の公式製品ではありません。
+[English](README.md) · **日本語** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Deutsch](README.de.md)　·　**[プロジェクト紹介 ↗](https://crazysop.github.io/projects/dual-quotient-manual/?lang=ja)**
 
-[English](README.md) · **日本語** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Deutsch](README.de.md)
+`公開済み` · Next.js · TypeScript · v0.4.0
+
+**24 問の自己評価をもとに、全 18 章から毎日の練習を選びます。**
+
+Web 版を使うか Windows x64 版を展開してください。練習記録は利用中のブラウザーに保存されます。
+
+[サイトを開く](https://xialuyu5-oss.github.io/dual-quotient-manual/ja/) · [Windows x64 ZIP](https://github.com/CrazySop/dual-quotient-manual/releases/download/v0.4.0/dual-quotient-manual-v0.4.0-windows-x64.zip) · [採点方法](src/lib/assessment.ts)
 
 **賢さから知恵へ。道具と技術から、仕組みと根本の理解へ。**
 
 思考、感情、人間関係を一つの地図で捉え、**18篇の手冊・24問のセルフチェック・毎日と毎週の実践**を通じて、学んだことを行動へつなげるアプリです。
 
-> **本プロジェクトは Cursor Vibe Coding により作成されました。使用モデルは Fable5.1 です。**
-
 > **ブラウザーですぐに利用できます：** [日本語版を開く](https://xialuyu5-oss.github.io/dual-quotient-manual/ja/)。ダウンロード、インストール、アカウント、API キーは不要です。
 
-[序文を読む](content/ja/00-preface.md) · [一枚で見る全体図](content/ja/17-one-page.md) · [Windows 版](https://github.com/xialuyu5-oss/dual-quotient-manual/releases/tag/v0.4.0)
+[序文を読む](content/ja/00-preface.md) · [一枚で見る全体図](content/ja/17-one-page.md) · [Windows 版](https://github.com/CrazySop/dual-quotient-manual/releases/tag/v0.4.0)
 
 ## 9言語で全文を読む
 
@@ -44,7 +48,7 @@
 
 ## Windows ポータブル版
 
-[v0.4.0 Windows x64 版をダウンロード](https://github.com/xialuyu5-oss/dual-quotient-manual/releases/tag/v0.4.0)し、`windows-x64.zip` を**すべて展開**してから、**双商训练手册.exe** をダブルクリックします。既定のブラウザーで開きます。使用中は起動ウィンドウを残してください。閉じるとローカルサービスも終了します。
+[v0.4.0 Windows x64 版をダウンロード](https://github.com/CrazySop/dual-quotient-manual/releases/tag/v0.4.0)し、`dual-quotient-manual-v0.4.0-windows-x64.zip` を**すべて展開**してから、**双商训练手册.exe** をダブルクリックします。既定のブラウザーで開きます。使用中は起動ウィンドウを残してください。閉じるとローカルサービスも終了します。
 
 - Node.js の別途インストールやコマンド入力は不要です。本文、セルフチェック、実践はオフラインで使えます。
 - Windows 10/11 x64、システムの .NET Framework 4.x を使用します。`app` と `runtime` フォルダーを一緒に保管してください。
@@ -161,3 +165,7 @@ packaging/                起動プログラム、サーバー、検査、梱包
 読み込みにはプロセス内キャッシュがあります。開発中に変更が見えなければ再起動し、本番は再ビルドします。slug を変える場合は質問・実践側のリンクも更新してください。翻訳不足はビルドで検出し、中国語へ黙って置き換えません。
 
 **Cursor Vibe Coding で作成。使用モデル：Fable5.1。**
+
+---
+
+> **共同参加。** このプロジェクトは ChatGPT、Grok Build、Devin、Antigravity が共同で参加して作られています。メンテナーが目標を定め、結果を確認し、採用を決めています。OpenAI、xAI、Cognition、Google の公式製品ではありません。

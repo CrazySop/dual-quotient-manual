@@ -1,14 +1,18 @@
 # 双商训练手册
 
-> **共同参与。** 本项目由 ChatGPT、Grok Build、Devin 与 Antigravity 共同参与完成。维护者设定目标、审阅结果，并决定最终取舍。这是独立项目，并非 OpenAI、xAI、Cognition 或 Google 的官方产品。
+[English](README.md) · [日本語](README.ja.md) · **简体中文** · [繁體中文](README.zh-TW.md) · [Deutsch](README.de.md)　·　**[项目展示页 ↗](https://crazysop.github.io/projects/dual-quotient-manual/?lang=zh-CN)**
 
-[English](README.md) · [日本語](README.ja.md) · **简体中文** · [繁體中文](README.zh-TW.md) · [Deutsch](README.de.md)
+`已发布` · Next.js · TypeScript · v0.4.0
+
+**从 24 题自评开始，在 18 章内容中挑选每天可以实践的练习。**
+
+可在线阅读，也可完整解压 Windows x64 包运行。练习记录保存在当前浏览器配置中。
+
+[在线体验](https://xialuyu5-oss.github.io/dual-quotient-manual/) · [Windows x64 ZIP](https://github.com/CrazySop/dual-quotient-manual/releases/download/v0.4.0/dual-quotient-manual-v0.4.0-windows-x64.zip) · [评分逻辑](src/lib/assessment.ts)
 
 **从聪明到智慧，从术器到道法。**
 
 把思考、情绪与人际关系放进同一张训练地图：通过 **18 篇手册、24 题自测、每日与每周打卡**，把读到的道理变成可以反复练习的行动。
-
-> **制作方式：本项目由 Cursor Vibe Coding 作成，使用模型 Fable5.1。**
 
 [在线网页版](https://xialuyu5-oss.github.io/dual-quotient-manual/) · [界面预览](#界面预览) · [开始阅读](content/00-preface.md) · [一页纸总纲](content/17-one-page.md) · [功能介绍](#功能介绍) · [本地运行](#本地运行) · [源码结构](#源码结构)
 
@@ -26,9 +30,9 @@
 
 ## Windows 免安装版
 
-**[下载 v0.4.0 Windows 免安装包](https://github.com/xialuyu5-oss/dual-quotient-manual/releases/tag/v0.4.0)**
+**[下载 v0.4.0 Windows 免安装包](https://github.com/CrazySop/dual-quotient-manual/releases/tag/v0.4.0)**
 
-下载 `windows-x64.zip` → 完整解压 → 双击 **双商训练手册.exe**，浏览器会自动打开。无需安装 Node.js，也无需输入命令。使用期间保留启动窗口，关闭窗口即可退出。
+下载 `dual-quotient-manual-v0.4.0-windows-x64.zip` → 完整解压 → 双击 **双商训练手册.exe**，浏览器会自动打开。无需安装 Node.js，也无需输入命令。使用期间保留启动窗口，关闭窗口即可退出。
 
 - 面向 Windows 10/11 x64，使用系统 .NET Framework 4.x；请保留随包附带的 `app`、`runtime` 文件夹。
 - 阅读、自测和打卡可离线使用，免安装版使用本机字体。
@@ -241,3 +245,7 @@ summary: 一句话摘要
 **本项目由 Cursor Vibe Coding 作成，使用模型 Fable5.1。**
 
 项目将中文手册、交互式自测与日常训练结合，用于探索 AI 辅助开发如何把一个内容想法做成可阅读、可交互、可持续使用的网页应用。
+
+---
+
+> **共同参与。** 本项目由 ChatGPT、Grok Build、Devin 与 Antigravity 共同参与完成。维护者设定目标、审阅结果，并决定最终取舍。这是独立项目，并非 OpenAI、xAI、Cognition 或 Google 的官方产品。

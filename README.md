@@ -1,18 +1,22 @@
 # Dual Quotient Training Manual
 
-> **Joint participation.** ChatGPT, Grok Build, Devin, and Antigravity worked on this project together. The maintainer set the goals, reviewed the results, and decided what to keep. This is an independent project, not an official product of OpenAI, xAI, Cognition, or Google.
+**English** · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Deutsch](README.de.md)　·　**[Project overview ↗](https://crazysop.github.io/projects/dual-quotient-manual/)**
 
-**English** · [日本語](README.ja.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [Deutsch](README.de.md)
+`Released` · Next.js · TypeScript · v0.4.0
+
+**Use a 24-question self-assessment to choose daily exercises from 18 chapters.**
+
+Use the web edition or extract the Windows x64 ZIP. Practice records stay in the browser profile you use.
+
+[Visit site](https://xialuyu5-oss.github.io/dual-quotient-manual/en/) · [Windows x64 ZIP](https://github.com/CrazySop/dual-quotient-manual/releases/download/v0.4.0/dual-quotient-manual-v0.4.0-windows-x64.zip) · [Scoring logic](src/lib/assessment.ts)
 
 **From cleverness to wisdom; from tools and techniques to systems and understanding.**
 
 An interactive handbook connecting clear thinking, emotional awareness and relationships through **18 chapters, a 24-question self-assessment and daily/weekly practice**.
 
-> **Created with Cursor Vibe Coding, using the Fable5.1 model.**
-
 > **Read and use it directly in your browser:** [Open the English web app](https://xialuyu5-oss.github.io/dual-quotient-manual/en/). No download, installation, account or API key required.
 
-[Read the preface](content/en/00-preface.md) · [One-page overview](content/en/17-one-page.md) · [Windows download](https://github.com/xialuyu5-oss/dual-quotient-manual/releases/tag/v0.4.0)
+[Read the preface](content/en/00-preface.md) · [One-page overview](content/en/17-one-page.md) · [Windows download](https://github.com/CrazySop/dual-quotient-manual/releases/tag/v0.4.0)
 
 ## Nine complete app languages
 
@@ -44,7 +48,7 @@ Your writing stays in this browser and is not uploaded. Languages share records 
 
 ## Windows portable edition
 
-[Download v0.4.0 for Windows x64](https://github.com/xialuyu5-oss/dual-quotient-manual/releases/tag/v0.4.0), fully extract `windows-x64.zip`, then double-click **双商训练手册.exe**. The handbook opens in your browser. Keep the launcher window open while using it; closing it stops the local service.
+[Download v0.4.0 for Windows x64](https://github.com/CrazySop/dual-quotient-manual/releases/tag/v0.4.0), fully extract `dual-quotient-manual-v0.4.0-windows-x64.zip`, then double-click **双商训练手册.exe**. The handbook opens in your browser. Keep the launcher window open while using it; closing it stops the local service.
 
 - No separate Node.js installation or commands. Reading, assessment and practice work offline with system fonts.
 - Windows 10/11 x64 with the system .NET Framework 4.x. Keep the bundled `app` and `runtime` folders alongside the launcher.
@@ -161,3 +165,7 @@ Chapters are prerendered during builds; interaction and storage happen in the br
 The content loader caches files in-process: restart development if edits do not appear, and rebuild production output. Changes to chapter slugs must also update assessment/practice links. Builds reject missing translations instead of silently substituting Chinese.
 
 **Created with Cursor Vibe Coding, using the Fable5.1 model.**
+
+---
+
+> **Joint participation.** ChatGPT, Grok Build, Devin, and Antigravity worked on this project together. The maintainer set the goals, reviewed the results, and decided what to keep. This is an independent project, not an official product of OpenAI, xAI, Cognition, or Google.
